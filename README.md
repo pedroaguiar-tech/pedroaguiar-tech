@@ -1,16 +1,50 @@
-## Hi there 👋
+# Olá, eu sou o Pedro Aguiar! 👋
 
-<!--
-**pedroaguiar-tech/pedroaguiar-tech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **Estudante de Análise e Desenvolvimento de Sistemas | Foco em Backend & Automação**
 
-Here are some ideas to get you started:
+Estou construindo minha trajetória na área de tecnologia com foco em **desenvolvimento backend, automação de processos e garantia de qualidade (QA)**. Tenho experiência prática em construir soluções de automação e sistemas com integração de APIs e banco de dados.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Tecnologias & Ferramentas
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+
+---
+
+### 🚀 Projetos em Destaque
+
+#### 🤖 [Achadinhos Tech — Bot de Automação & Agendamento](https://github.com/pedroaguiar-tech/achadinhos-tech)
+Sistema autônomo de busca, tratamento de dados e publicação automática de promoções.
+* **Automação Backend:** Rotinas de execução programada com `node-cron`.
+* **Tratamento de Dados:** Leitura, extração de preços e parsing de links de e-commerce.
+* **Persistência:** Banco de dados SQLite integrado para evitar duplicidade de postagens.
+* **Stack:** `Node.js`, `TypeScript`, `GrammY (Telegram API)`, `SQLite`, `Express`.
+
+#### 💈 [Sistema de Gestão & Agendamento para Barbearia](https://github.com/pedroaguiar-tech/sistema-barbearia)
+Aplicação voltada para a gestão comercial e organização de fluxo de clientes.
+* **Regras de Negócio:** Tratamento de horários e listagem dinâmica de serviços.
+* **Interface & Usabilidade:** Design focado no agendamento simples e rápido.
+* **Stack:** `JavaScript`, `Node.js`, `HTML5`, `CSS3`.
+
+---
+
+### 📊 Estatísticas no GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=pedroaguiar-tech&show_icons=true&theme=dark&include_all_commits=true" alt="Estatísticas do GitHub" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=pedroaguiar-tech&layout=compact&theme=dark" alt="Linguagens mais usadas" height="150" />
+</p>
+
+---
+
+📫 **Contatos & Conexões:**
+* **LinkedIn:** [Pedro Henrique](https://www.linkedin.com/in/pedro-henrique-026b3126a/)
+* **E-mail:** [pedroaguiar.tech@gmail.com](mailto:pedroaguiar.tech@gmail.com)
