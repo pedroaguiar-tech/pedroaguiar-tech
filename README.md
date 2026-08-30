@@ -21,6 +21,18 @@ Estou construindo minha trajetória na área de tecnologia com foco em **desenvo
 
 ### 🚀 Projetos em Destaque
 
+#### 🎮 [WL Tracker — Plataforma de Analytics para EA FC](https://github.com/pedroaguiar-tech/wl-tracker)
+Aplicação web Full-Stack para acompanhamento e análise de desempenho no modo competitivo Weekend League do EA FC.
+* **Regras de Negócio:** Cálculo automático de Ranks competitivos oficiais, registro de partidas, artilheiros, garçons e MVPs.
+* **Geração de Mídia:** Exportação de cards visuais dinâmicos diretamente para os Stories do Instagram.
+* **Stack:** `Next.js`, `TypeScript`, `Tailwind CSS`, `Supabase`.
+
+#### 🏢 [S&V Sistemas — Agência de Tecnologia, Marketing & Design](#)
+Landing page oficial e ambiente de conversão corporativa da agência S&V, estruturada para captação de clientes e apresentação de portfólio.
+* **Soluções de Negócios:** Integração de serviços de tecnologia (sistemas de agendamento e automação), marketing estratégico e identidade visual.
+* **Interface & Usabilidade:** Design moderno (Dark Mode) com animações CSS fluidas, responsividade total e botões de Call-to-Action (CTA) otimizados para contato direto via WhatsApp.
+* **Stack:** `HTML5`, `CSS3 (Flexbox/Grid)`, `FontAwesome`.
+
 #### 🤖 [Achadinhos Tech — Bot de Automação & Agendamento](https://github.com/pedroaguiar-tech/achadinhos-tech)
 Sistema autônomo de busca, tratamento de dados e publicação automática de promoções.
 * **Automação Backend:** Rotinas de execução programada com `node-cron`.
